@@ -152,32 +152,6 @@ See [Safety and Recovery](docs/safety-and-recovery.md) for details.
 | Real-Time Clock          | DS3231                 |
 | Display                  | 16×2 I2C LCD           |
 
-## Repository Structure
-
-```text
-smart-greenhouse/
-├── firmware/
-│   ├── SmartGreenhouse.ino
-│   ├── config.example.h
-│   └── README.md
-│
-├── hardware/
-│   ├── wiring/
-│   └── components.md
-│
-├── docs/
-│   ├── architecture.md
-│   ├── hardware.md
-│   ├── watering-system.md
-│   ├── safety-and-recovery.md
-│   └── images/
-│       └── hardware/
-│
-├── README.md
-├── LICENSE
-└── .gitignore
-```
-
 ## Documentation
 
 | Document                                           | Description                                       |
