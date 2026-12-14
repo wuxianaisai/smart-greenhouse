@@ -6,7 +6,7 @@ Smart Greenhouse is an embedded IoT project designed to automate essential growi
 
 The system combines ESP32 firmware, physical automation hardware, sensor monitoring, and a web-based management interface into a unified solution.
 
-\<p align="center">   \<img src="docs/images/hardware/greenhouse-overview\.jpg" alt="Smart Greenhouse prototype" width="85%"> \</p>
+![Smart Greenhouse prototype](docs/images/hardware/greenhouse-overview.jpg)
 
 ---
 
